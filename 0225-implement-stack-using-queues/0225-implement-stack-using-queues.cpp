@@ -1,7 +1,7 @@
 class MyStack {
 public:
-    queue<int> que1;
-    queue<int> que2;
+    queue<int>que1;
+    queue<int>que2;
 
     MyStack() {
         
