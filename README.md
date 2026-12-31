@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0260-single-number-iii) |
 | [0455-assign-cookies](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0455-assign-cookies) |
+| [0496-next-greater-element-i](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0860-lemonade-change](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0496-next-greater-element-i](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0904-fruit-into-baskets](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0904-fruit-into-baskets) |
 ## Counting
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [0496-next-greater-element-i](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0496-next-greater-element-i) |
 ## Design
 |  |
 | ------- |
@@ -117,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/gunjansaini7717-ctrl/Leetcode/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
